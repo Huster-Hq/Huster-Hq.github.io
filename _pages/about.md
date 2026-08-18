@@ -99,12 +99,12 @@ My research interests foucs on algorithms for Health Examination in Endoscopy im
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 </div><img src='images/DPO-Clin.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Linguistically-Aligned and Visually-Grounded Preference Optimization for Clinically-Augmented Medical Report Generation]()
+[Linguistically-Aligned and Visually-Grounded Preference Optimization for Clinically-Augmented Medical Report Generation](https://arxiv.org/abs/2608.08494)
 
 **Qiang Hu**<span style="color:#0D6EFD">&#42;</span>, Yuxuan Luo<span style="color:#0D6EFD">&#42;</span>, Yingjie Guo, Hao Wang, Qimei Wang, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
 
 [**Code**]()
-[**Paper**]()
+[**Paper**](https://arxiv.org/abs/2608.08494)
 - DPO-Clin is a VLM post-training framework that adapts DPO to clinically reliable MRG. By constructing entity-level, linguistically aligned preference pairs and introducing retrieval-augmented multimodal DPO for visual grounding, DPO-Clin improves the clinical quality of reports across radiology and endoscopy scenarios.
 </div>
 </div>
