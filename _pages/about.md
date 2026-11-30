@@ -103,7 +103,7 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 
 **Qiang Hu**<span style="color:#0D6EFD">&#42;</span>, Yuxuan Luo<span style="color:#0D6EFD">&#42;</span>, Yingjie Guo, Hao Wang, Qimei Wang, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
 
-[**Code**]()
+[**Code**](https://github.com/Huster-Hq/DPO-Clin)
 [**Paper**](https://arxiv.org/abs/2608.08494)
 - DPO-Clin is a VLM post-training framework that adapts DPO to clinically reliable MRG. By constructing entity-level, linguistically aligned preference pairs and introducing retrieval-augmented multimodal DPO for visual grounding, DPO-Clin improves the clinical quality of reports across radiology and endoscopy scenarios.
 </div>
