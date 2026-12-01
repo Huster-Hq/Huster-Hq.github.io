@@ -63,6 +63,7 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 # 🔥 News
 <div class="news-scroll" markdown="1">
 
+- *2026.12*: &nbsp;🎉🎉 One paper was accepted by AAAI 2027. Congratulations to <a href='https://scatteredrain.github.io/'>Zhenyu Yi!
 - *2026.06*: &nbsp;🎉🎉 One paper ``DPO-Clin`` was accepted by ECCV 2026. My first work related to VLM Post-Training.
 - *2026.06*: &nbsp;🎉🎉 One paper ``M2C`` was accepted by MICCAI 2026. Congratulations to Shaoqing Zhai!
 - *2026.03*: &nbsp;🎉🎉 One paper was accepted by ICME 2026. Congratulations to Hao Wang!
@@ -207,6 +208,8 @@ Quan Zhou<span style="color:#0D6EFD">&#42;</span>, Gan Luo<span style="color:#0D
 - To reduce false positive predictions of polyp detectors in clinical applications, we propose a novel image synthesis method, namely DADA, that integrates diffusion models with adversarial attacks, focusing on generating high-value negative samples capable of effectively misleading polyp detectors.
 </div>
 </div>
+
+- ``AAAI 2026`` [CARVE: Cross-Slice Anisotropic Reallocation of Visual Evidence for Efficient 3D Medical Volume Understanding](https://arxiv.org/pdf/2608.04515), Zhenyu Yi, Qiang Hu, Zhenhao Li, Jiaxuan Zhao, Yusong Sun, Lichi Zhang<span style="color:#FFA500">&#8224;</span>
 
 - ``ICME 2026 (Oral)`` [Moving Light Adaptive Colonoscopy Reconstruction via Illumination-Attenuation-Aware 3D Gaussian Splatting](https://arxiv.org/abs/2510.18739), Hao Wang<span style="color:#0D6EFD">&#42;</span>, Ying Zhou<span style="color:#0D6EFD">&#42;</span>, Haoyu Zhao, Rui Wang, **Qiang Hu**, Xin Zhang, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
 
