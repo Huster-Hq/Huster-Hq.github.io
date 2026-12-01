@@ -21,16 +21,6 @@ I am a currently a second-year (2025.09-) Ph.D. candidate at the Huazhong Univer
 My research foucs mainly on algorithms for Health Examination in Endoscopy images/videos, including VLM Reasoning, Post-Training, Self-Evolution. If you are interested in my research, welcome to communicate with me!!!
 
 
-<!-- # 🔥 News
-- *2025.11*: &nbsp;🎉🎉 One paper ``PaGKD`` was accepted by AAAI 2026. Congratulations to the co-author Qimei Wang!
-- *2025.05*: &nbsp;🎉🎉 Two papers ``ADD`` and ``DADA`` were ``early accepted`` by MICCAI 2025 (Top 9%). Congratulations to Qimei Wang and Gan Luo!
-- *2024.12*: &nbsp;🎉🎉 One paper ``PSDNet`` was accepted by ICASSP 2025!
-- *2024.12*: &nbsp;🎉🎉 One paper ``MonoBox`` was accepted by AAAI 2025!
-- *2024.10*: &nbsp;🎉🎉 One paper was accepted by JBHI. Congratulations to Fang Peng!
-- *2024.09*: &nbsp;🎉🎉 I won the ``National Scholarship for Master Students`` (HUST).
-- *2024.09*: &nbsp;🎉🎉 Our paper ``SALI`` was invited as an ``Oral presentation`` (<3%) in MICCAI 2024. 
-- *2024.06*: &nbsp;🎉🎉 One paper ``SALI`` was accepted by MICCAI 2024. Congratulations to the co-author Zhenyu Yi! -->
-
 
 <style>
 /* 定义滚动窗口的样式 */
@@ -75,7 +65,7 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 - *2024.10*: &nbsp;🎉🎉 One paper was accepted by JBHI. Congratulations to Fang Peng!
 - *2024.09*: &nbsp;🎉🎉 I won the ``National Scholarship for Master Students`` (HUST).
 - *2024.09*: &nbsp;🎉🎉 Our paper ``SALI`` was invited as an ``Oral presentation`` (<3%) in MICCAI 2024. 
-- *2024.06*: &nbsp;🎉🎉 One paper ``SALI`` was accepted by MICCAI 2024. Congratulations to the co-author Zhenyu Yi!
+- *2024.06*: &nbsp;🎉🎉 One paper ``SALI`` was accepted by MICCAI 2024. Congratulations to the co-author <a href='https://scatteredrain.github.io/'>Zhenyu Yi</a>!
 
 </div>
 
@@ -209,7 +199,7 @@ Quan Zhou<span style="color:#0D6EFD">&#42;</span>, Gan Luo<span style="color:#0D
 </div>
 </div>
 
-- ``AAAI 2026`` [CARVE: Cross-Slice Anisotropic Reallocation of Visual Evidence for Efficient 3D Medical Volume Understanding](https://arxiv.org/pdf/2608.04515), Zhenyu Yi, Qiang Hu, Zhenhao Li, Jiaxuan Zhao, Yusong Sun, Lichi Zhang<span style="color:#FFA500">&#8224;</span>
+- ``AAAI 2026`` [CARVE: Cross-Slice Anisotropic Reallocation of Visual Evidence for Efficient 3D Medical Volume Understanding](https://arxiv.org/pdf/2608.04515), Zhenyu Yi, **Qiang Hu**, Zhenhao Li, Jiaxuan Zhao, Yusong Sun, Lichi Zhang<span style="color:#FFA500">&#8224;</span>
 
 - ``ICME 2026 (Oral)`` [Moving Light Adaptive Colonoscopy Reconstruction via Illumination-Attenuation-Aware 3D Gaussian Splatting](https://arxiv.org/abs/2510.18739), Hao Wang<span style="color:#0D6EFD">&#42;</span>, Ying Zhou<span style="color:#0D6EFD">&#42;</span>, Haoyu Zhao, Rui Wang, **Qiang Hu**, Xin Zhang, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
 
