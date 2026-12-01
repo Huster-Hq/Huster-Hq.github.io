@@ -199,7 +199,7 @@ Quan Zhou<span style="color:#0D6EFD">&#42;</span>, Gan Luo<span style="color:#0D
 </div>
 </div>
 
-- ``AAAI 2026`` [CARVE: Cross-Slice Anisotropic Reallocation of Visual Evidence for Efficient 3D Medical Volume Understanding](https://arxiv.org/pdf/2608.04515), Zhenyu Yi, **Qiang Hu**, Zhenhao Li, Jiaxuan Zhao, Yusong Sun, Lichi Zhang<span style="color:#FFA500">&#8224;</span>
+- ``AAAI 2027`` [CARVE: Cross-Slice Anisotropic Reallocation of Visual Evidence for Efficient 3D Medical Volume Understanding](https://arxiv.org/pdf/2608.04515), Zhenyu Yi, **Qiang Hu**, Zhenhao Li, Jiaxuan Zhao, Yusong Sun, Lichi Zhang<span style="color:#FFA500">&#8224;</span>
 
 - ``ICME 2026 (Oral)`` [Moving Light Adaptive Colonoscopy Reconstruction via Illumination-Attenuation-Aware 3D Gaussian Splatting](https://arxiv.org/abs/2510.18739), Hao Wang<span style="color:#0D6EFD">&#42;</span>, Ying Zhou<span style="color:#0D6EFD">&#42;</span>, Haoyu Zhao, Rui Wang, **Qiang Hu**, Xin Zhang, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
 
