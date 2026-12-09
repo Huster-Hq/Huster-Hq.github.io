@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 I am a currently a second-year (2025.09-) Ph.D. candidate at the Huazhong University of Science and Technology (HUST), advised by <a href='https://andysis.github.io/'>Zhiwei Wang</a> and <a href='http://faculty.hust.edu.cn/liqiang15/zh_CN/index.htm'>Qiang Li</a>. Before that, I recieved my Bachelor Engineering degree at the HUST in 2022.
 
-My research foucs mainly on algorithms for Health Examination in Endoscopy images/videos, including VLM Reasoning, Post-Training, Self-Evolution. If you are interested in my research, welcome to communicate with me!!!
+My research foucs mainly on algorithms for Health Examination in Endoscopy images/videos. Recently, I have been particularly interested in **interactive and proactive medical assistants**, with the goal of developing AI assistants that can actively collaborate with clinicians. If you are interested in my research, welcome to communicate with me!!!
 
 
 
