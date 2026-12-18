@@ -53,7 +53,7 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 # 🔥 News
 <div class="news-scroll" markdown="1">
 
-- *2026.06*: &nbsp;🎉🎉 One paper ``Distill-ICL`` was accepted by ICLR 2027.
+- *2026.12*: &nbsp;🎉🎉 One paper ``Distill-ICL`` was accepted by ICLR 2027.
 - *2026.12*: &nbsp;🎉🎉 One paper was accepted by AAAI 2027. Congratulations to <a href='https://scatteredrain.github.io/'>Zhenyu Yi</a>!
 - *2026.06*: &nbsp;🎉🎉 One paper ``DPO-Clin`` was accepted by ECCV 2026. My first work related to VLM Post-Training.
 - *2026.06*: &nbsp;🎉🎉 One paper ``M2C`` was accepted by MICCAI 2026. Congratulations to Shaoqing Zhai!
@@ -74,7 +74,7 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 # 📝 Publications 
 ### (Note: <span style="color:#0D6EFD">&#42;</span>: Co-first author, <span style="color:#FFA500">&#8224;</span>: Corresponding author)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 </div><img src='images/Distill-ICL.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 </div><img src='images/Distill-ICL.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Distilling Reasoning Chain and Chain-Local Experiences for Few-Shot Multimodal In-Context Learning](https://openreview.net/forum?id=n3DF5lNthB&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))
