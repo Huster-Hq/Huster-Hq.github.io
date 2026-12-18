@@ -83,7 +83,7 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 
 [**Code**]()
 [**Paper**](https://openreview.net/forum?id=n3DF5lNthB&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))
-- Distill-ICL is a training-free in-context learning framework that enables general-purpose large vision-language models to reason more reliably across specialized domains such as medicine and finance. From just a few task-specific in-context demonstrations, it distills a shared reasoning strategy and provides step-specific visual guidance to help models identify decisive visual cues and avoid perceptual errors.
+- Distill-ICL is a training-free in-context learning framework that enables general-purpose LVLMs to reason more reliably across specialized domains such as medicine and finance. From just a few in-context demonstrations, it distills a shared reasoning chain and provides step-specific experience to help models identify decisive visual cues and avoid perceptual errors.
 </div>
 </div>
 
