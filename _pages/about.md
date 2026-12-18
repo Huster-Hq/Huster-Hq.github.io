@@ -74,16 +74,16 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 # 📝 Publications 
 ### (Note: <span style="color:#0D6EFD">&#42;</span>: Co-first author, <span style="color:#FFA500">&#8224;</span>: Corresponding author)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 </div><img src='images/SAMIX.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 </div><img src='images/Distill-ICL.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[SAMIX: Reinforcing SAM2 with Semantic Adapter and Reference Selecting Policy for Mix-Supervised Segmentation](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAMIX_Reinforcing_SAM2_with_Semantic_Adapter_and_Reference_Selecting_Policy_CVPR_2026_paper.html)
+[Distilling Reasoning Chain and Chain-Local Experiences for Few-Shot Multimodal In-Context Learning](https://openreview.net/forum?id=n3DF5lNthB&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))
 
-**Qiang Hu**, Jiajie Wei, Zhenyu Yi, Zhifen Yan, Yingjie Guo, Hongkuan Shi, Ge-Peng Ji, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
+**Qiang Hu**<span style="color:#0D6EFD">&#42;</span>, Yuxuan Luo<span style="color:#0D6EFD">&#42;</span>, Zhenyu Yi<span style="color:#0D6EFD">&#42;</span>, Ying Chen, Yingjie Guo, Yuanhong Xie, Huimin Chen, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
 
-[**Code**](https://github.com/Huster-Hq/SAMIX)
-[**Paper**](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAMIX_Reinforcing_SAM2_with_Semantic_Adapter_and_Reference_Selecting_Policy_CVPR_2026_paper.html)
-- SAMIX is a RL-empowered in-context segmenter comprising two core components: SA-SAM2 and SPNet. SA-SAM2 leverages a lightweight semantic adapter to transform the vanilla SAM2 into an in-context segmenter, enabling cross-image semantic tracking capabilities. Meanwhile, SPNet is trained via GRPO with customized verifiable rewards to retrieve valuable visual contexts from a data pool for the query image, effectively empowering SA-SAM2.
+[**Code**]()
+[**Paper**](https://openreview.net/forum?id=n3DF5lNthB&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))
+- Distill-ICL is a training-free in-context learning framework that enables general-purpose large vision-language models to reason more reliably across specialized domains such as medicine and finance. From just a few task-specific in-context demonstrations, it distills a shared reasoning strategy and provides step-specific visual guidance to help models identify decisive visual cues and avoid perceptual errors.
 </div>
 </div>
 
