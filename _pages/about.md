@@ -79,7 +79,7 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 
 [Distilling Reasoning Chain and Chain-Local Experiences for Few-Shot Multimodal In-Context Learning](https://openreview.net/forum?id=n3DF5lNthB&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))
 
-**Qiang Hu**<span style="color:#0D6EFD">&#42;</span>, Yuxuan Luo<span style="color:#0D6EFD">&#42;</span>, Zhenyu Yi<span style="color:#0D6EFD">&#42;</span>, Ying Chen, Yingjie Guo, Yuanhong Xie, Huimin Chen, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
+**Qiang Hu**<span style="color:#0D6EFD">&#42;</span>, Yuxuan Luo<span style="color:#0D6EFD">&#42;</span>, Zhenyu Yi<span style="color:#0D6EFD">&#42;</span>, Ying Chen, Yingjie Guo, Yuanhong Xie, Huimin Chen<span style="color:#FFA500">&#8224;</span>, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
 
 [**Code**]()
 [**Paper**](https://openreview.net/forum?id=n3DF5lNthB&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))
