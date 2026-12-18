@@ -53,6 +53,7 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 # 🔥 News
 <div class="news-scroll" markdown="1">
 
+- *2026.06*: &nbsp;🎉🎉 One paper ``Distill-ICL`` was accepted by ICLR 2027.
 - *2026.12*: &nbsp;🎉🎉 One paper was accepted by AAAI 2027. Congratulations to <a href='https://scatteredrain.github.io/'>Zhenyu Yi</a>!
 - *2026.06*: &nbsp;🎉🎉 One paper ``DPO-Clin`` was accepted by ECCV 2026. My first work related to VLM Post-Training.
 - *2026.06*: &nbsp;🎉🎉 One paper ``M2C`` was accepted by MICCAI 2026. Congratulations to Shaoqing Zhai!
@@ -72,6 +73,20 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 
 # 📝 Publications 
 ### (Note: <span style="color:#0D6EFD">&#42;</span>: Co-first author, <span style="color:#FFA500">&#8224;</span>: Corresponding author)
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 </div><img src='images/SAMIX.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SAMIX: Reinforcing SAM2 with Semantic Adapter and Reference Selecting Policy for Mix-Supervised Segmentation](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAMIX_Reinforcing_SAM2_with_Semantic_Adapter_and_Reference_Selecting_Policy_CVPR_2026_paper.html)
+
+**Qiang Hu**, Jiajie Wei, Zhenyu Yi, Zhifen Yan, Yingjie Guo, Hongkuan Shi, Ge-Peng Ji, Qiang Li, Zhiwei Wang<span style="color:#FFA500">&#8224;</span>
+
+[**Code**](https://github.com/Huster-Hq/SAMIX)
+[**Paper**](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAMIX_Reinforcing_SAM2_with_Semantic_Adapter_and_Reference_Selecting_Policy_CVPR_2026_paper.html)
+- SAMIX is a RL-empowered in-context segmenter comprising two core components: SA-SAM2 and SPNet. SA-SAM2 leverages a lightweight semantic adapter to transform the vanilla SAM2 into an in-context segmenter, enabling cross-image semantic tracking capabilities. Meanwhile, SPNet is trained via GRPO with customized verifiable rewards to retrieve valuable visual contexts from a data pool for the query image, effectively empowering SA-SAM2.
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 </div><img src='images/SAMIX.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
