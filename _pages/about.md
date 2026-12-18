@@ -53,7 +53,7 @@ My research foucs mainly on algorithms for Health Examination in Endoscopy image
 # 🔥 News
 <div class="news-scroll" markdown="1">
 
-- *2026.12*: &nbsp;🎉🎉 One paper ``Distill-ICL`` was accepted by ICLR 2027.
+- *2026.12*: &nbsp;🎉🎉 One paper ``Distill-ICL`` (multimodal in-context learning) was accepted by ICLR 2027.
 - *2026.12*: &nbsp;🎉🎉 One paper was accepted by AAAI 2027. Congratulations to <a href='https://scatteredrain.github.io/'>Zhenyu Yi</a>!
 - *2026.06*: &nbsp;🎉🎉 One paper ``DPO-Clin`` was accepted by ECCV 2026. My first work related to VLM Post-Training.
 - *2026.06*: &nbsp;🎉🎉 One paper ``M2C`` was accepted by MICCAI 2026. Congratulations to Shaoqing Zhai!
